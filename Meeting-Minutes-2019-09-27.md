@@ -1,4 +1,5 @@
 Discord Call
+
 Present: George, William, Frank, Raghav, Samantha
 
 Discussions:
