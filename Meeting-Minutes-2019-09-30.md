@@ -5,5 +5,7 @@ Present: Everyone
 - Allocated tasks for each team member to complete for the prototype:
 
 Preet & Marc: Beach
+
 George, William, & Frank: Forest
+
 Raghav & Sam: Antarctic
