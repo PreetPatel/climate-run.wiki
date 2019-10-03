@@ -1,4 +1,6 @@
 Met at ~12:45
+Location: Arts Centre
+Present: Everyone
 
 Shared ideas
 - Samantha: Risk-like, resource management strategy game where the player has to work to replace coal plants with solar power plants
