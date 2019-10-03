@@ -1,5 +1,7 @@
 Met at ~12:45
+
 Location: Arts Centre
+
 Present: Everyone
 
 Shared ideas
