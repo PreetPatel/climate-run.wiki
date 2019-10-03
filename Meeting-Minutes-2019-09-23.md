@@ -1,5 +1,9 @@
 Met at 12:15 pm
 
+Location: Arts Centre
+
+Present: Everyone
+
 Preet: problem with the story (so far) is that there’s no direct correlation to global warming and its causes
 
 We CAN introduce climate change concepts into our idea
