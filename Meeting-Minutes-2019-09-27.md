@@ -1,3 +1,5 @@
+Time: 8 pm
+
 Discord Call
 
 Present: George, William, Frank, Raghav, Samantha
