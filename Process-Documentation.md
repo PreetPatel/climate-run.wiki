@@ -16,7 +16,7 @@
 | Frank    | Player movement, Cutscenes           |                            | Item collection                  |                                  |
 | Samantha | Main menu, Level selector            | Random generation          |                                  |                                  |
 | Raghav   |                                      | Level design, endless mode | Level design                     |                                  |
-| George   |                                      | Random generation + level design + Item collection |                                  |                                  |
+| George   |                                      |                            | Random generation + level design + Item collection |                                  |
 | Guangya  | DeathMenu                            |                            | Random generation + level design | Level design                     |
 
 ## Reflections:
