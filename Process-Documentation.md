@@ -7,8 +7,8 @@ Meetings:
 Individual Contributions:
 | Technical coding | Asset creation | Researching |
 | ------------- | ------------- | ------------- |
-| Antarctica  |   |  |
-| Beach  |   |  |
-| Forest  |   |  |
+| Antarctica  |  Content Cell  | Content Cell  |
+| Beach  |  Content Cell  | Content Cell  |
+| Forest  | Content Cell   | Content Cell  |
 
 Reflections:
