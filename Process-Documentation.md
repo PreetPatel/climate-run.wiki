@@ -5,6 +5,7 @@ Meetings:
 *
 
 Individual Contributions:
+
 | Technical coding | Asset creation | Researching |
 | --- | --- | --- |
 | Preet Patel | ppat504 | [PreetPatel](https://github.com/PreetPatel) |
