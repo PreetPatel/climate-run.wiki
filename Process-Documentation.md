@@ -15,8 +15,7 @@
 | Marc     | Fixes for camera and player movement |                            |                                  | Random generation + level design |
 | Frank    | Player movement, Cutscenes           |                            | Item collection                  |                                  |
 | Samantha | Main menu, Level selector            | Random generation          |                                  |                                  |
-| Raghav   |                                      | Level design, endless mode,
-random generation | Level design                     |                                  |
+| Raghav   |                                      | Level design, endless mode,| Level design                     |                                  |
 | George   |                                      |                            | Random generation + level design + Item collection |                                  |
 | Guangya  | DeathMenu                            |                            | Random generation + level design | Level design                     |
 
