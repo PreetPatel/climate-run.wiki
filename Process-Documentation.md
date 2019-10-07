@@ -6,11 +6,11 @@ Meetings:
 
 Individual Contributions:
 
-|  | Technical coding | Asset creation | Researching |
+|  | Technical coding | Asset creation | Researching | Cut Scenes | App Building |
 | --- | --- | --- | --- |
-| Antarctica | ppat504 | [PreetPatel](https://github.com/PreetPatel) |
-| Beach| mbur556 | [margeobur](https://github.com/margeobur/) |
-| Forest | swoo490 | [wooneh](https://github.com/wooneh/) |
-
+| Antarctica | Raghav Garg, Samantha Woon | Raghav Garg, Samantha Woon | Raghav Garg, Samantha Woon|
+| Beach| Guangya Zhu | Guangya Zhu | Guangya Zhu |
+| Forest | Preet Patel, Marc Burgess | Preet Patel, Marc Burgess | Preet Patel, Marc Burgess|
+|        |           |                 |              | Frank Wang Ma | Frank Wang Ma|
 
 Reflections:
