@@ -20,7 +20,11 @@ Present: Everyone
 * Delegated tasks:
 
 Testing - Everyone
+
 Complete Beach level - George, Guangya, Raghav
+
 Complete Cutscenes - Frank
+
 Complete Forest level - Marc, Preet
+
 Update Main Menu for testing - Samantha
