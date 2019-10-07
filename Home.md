@@ -9,5 +9,5 @@
 | Samantha Woon | swoo490 | [wooneh](https://github.com/wooneh/) |
 | Frank Wang Ma | fwan175 | [FrankWangma](https://github.com/FrankWangma/) |
 | George McErlean | gmce822 | [George Mcerlean](https://github.com/George-E-M) |
-| Guangya Zhu | gzhu282 |  |
+| Guangya Zhu | gzhu282 | [NoMacAlive](https://github.com/NoMacAlive) |
 | Raghav Garg | rgar969 | [Raghav Garg](https://github.com/raghavgarg32) |
