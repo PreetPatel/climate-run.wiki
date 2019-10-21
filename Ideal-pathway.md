@@ -4,8 +4,9 @@
 * Swipe down to slide
  
 **CHEAT CODES**: Open pause menu and tap bottom right of it to skip to ending cutscene. This skip is invisible. The story mode is where this cheat code is significant, as it will trigger the cutscene. Nothing will happen in Endless mode.
- 
-Button is highlighted here by the red square (not present in the game
+
+![](https://i.imgur.com/kRKzFrx.png)
+Button is highlighted here by the red square (not present in the game)
 
 **STORY**: Select story mode from the main menu. For testing purposes, a level selector was put there, so that the markers can choose which level to test.
  
@@ -21,6 +22,6 @@ The third level is Forest, where the player must collect seeds to plant.
  
 **ENDLESS**: Select endless mode from the main menu. This will bring you to a level selector. Select which level you would like to play. This will start the level without the story aspects. This level will be endless and the user has to try to obtain the highest possible score. 
 
-SUBMIT HIGH SCORE: After achieving a score in an endless level which is higher than the previous high score, the user will be presented with a pop-up. On the pop-up, users can input their initials and have their high score saved.
+**SUBMIT HIGH SCORE**: After achieving a score in an endless level which is higher than the previous high score, the user will be presented with a pop-up. On the pop-up, users can input their initials and have their high score saved.
 
-ACCESSING HIGH SCORE: In the main menu, select the trophy button. This will open up a leaderboard. This leaderboard has multiple tabs. Each tab presents the leader board for each endless level
+**ACCESSING HIGH SCORE**: In the main menu, select the trophy button. This will open up a leaderboard. This leaderboard has multiple tabs. Each tab presents the leader board for each endless level
