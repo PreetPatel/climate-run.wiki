@@ -11,13 +11,13 @@
 
 | Name     | GameMechanics                        | Antarctica                 | Beach                            | Forest                           |
 |----------|--------------------------------------|----------------------------|----------------------------------|----------------------------------|
-| Preet    | Mobile Input                         |                            |                                  | Random generation + level design |
-| Marc     | Fixes for camera and player movement |                            |                                  | Random generation + level design |
+| Preet    | Mobile Input, Player movement                         |                            |                                  | Random generation + level design, endless mode|
+| Marc     | Fixes for camera and player movement |                            |                                  | Random generation + level design, companion character |
 | Frank    | Player movement, Cutscenes           |                            | Item collection                  |                                  |
 | Samantha | Main menu, Level selector            | Random generation          |                                  |                                  |
 | Raghav   |                                      | Level design, endless mode, random generation| Level design                     |                                  |
 | George   |                                      |                            | Random generation + level design + Item collection |                                  |
-| Guangya  | DeathMenu                            |                            | Random generation + level design | Level design                     |
+| Guangya  | DeathMenu                            |                            | Random generation + level design |                     |
 
 ## Reflections:
 Version control in Unity proved quite challenging at times because the editor software has proprietary data files which make it hard to resolve merge conflicts. In addition to working in separate branches, we found that communicating with each other about the changes we made to game scenes was important for avoiding conflicts. 
