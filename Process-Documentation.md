@@ -14,7 +14,7 @@
 
 | Name     | GameMechanics                        | Antarctica                 | Beach                            | Forest                           |
 |----------|--------------------------------------|----------------------------|----------------------------------|----------------------------------|
-| Preet    | Mobile Input, Player movement                         |                            |                                  | Random generation + level design, endless mode|
+| Preet    | Mobile Input, Player movement                         |                            |Design                                  | Random generation + level design, endless mode|
 | Marc     | Fixes for camera and player movement |                            |                                  | Random generation + level design, companion character |
 | Frank    | Player movement, Cutscenes           |                            | Item collection                  |                                  |
 | Samantha | Main menu, Level selector, Cutscenes, Exit screen, Endless, Level Transitions            | Random generation, Level design, Storyline, Companion character          |                                  |                                  |
