@@ -6,7 +6,6 @@
 * https://github.com/PreetPatel/SOFTENG306A2/wiki/Meeting-Minutes-2019-09-30
 * https://github.com/PreetPatel/SOFTENG306A2/wiki/Meeting-Minutes-2019-10-07
 * https://github.com/PreetPatel/SOFTENG306A2/wiki/Meeting-Minutes-2019-10-08
-* https://github.com/PreetPatel/SOFTENG306A2/wiki/Meeting-Minutes-2019-10-08
 * https://github.com/PreetPatel/SOFTENG306A2/wiki/Meeting-Minutes-2019-10-15
 * https://github.com/PreetPatel/SOFTENG306A2/wiki/Meeting-Minutes-2019-10-21
 
