@@ -17,7 +17,7 @@
 | Preet    | Mobile Input, Player movement, Base functionality for menus                               |                            |Design                                  | Random generation + level design, endless mode|
 | Marc     | Fixes for camera and player movement |                            |                                  | Random generation + level design, companion character, fire truck |
 | Frank    | Player movement, Cutscenes, UI design and code, music, sound effects, Settings, Main Menu, Level Selector, Death menu, Pause menu, Highscore Screen, Leaderboards, saving settings and leaderboards|                            | Item collection, Garbage obstacle spawning, cutscene and code                   |                                  |
-| Samantha | Main menu, Level selector, Cutscenes, Exit screen, Endless, Level Transitions            | Random generation, Level design, Storyline, Companion character          |                                  |                                  |
+| Samantha | Main menu, Level selector, Cutscenes, Exit screen, Endless, Level Transitions, Cheat code            | Random generation, Level design, Storyline, Companion character          |                                  |                                  |
 | Raghav   |                                      | Level design, endless mode, random generation| Level design                     |                                  |
 | George   |                                      |                            | Random generation + level design + Item collection |                                  |
 | Guangya  | DeathMenu                            |                            | Random generation + level design |                     |
