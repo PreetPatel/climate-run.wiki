@@ -16,7 +16,7 @@
 |----------|--------------------------------------|----------------------------|----------------------------------|----------------------------------|
 | Preet    | Mobile Input, Player movement                         |                            |Design                                  | Random generation + level design, endless mode|
 | Marc     | Fixes for camera and player movement |                            |                                  | Random generation + level design, companion character |
-| Frank    | Player movement, Cutscenes           |                            | Item collection                  |                                  |
+| Frank    | Player movement, Cutscenes, UI design, music, sound effects|                            | Item collection                  |                                  |
 | Samantha | Main menu, Level selector, Cutscenes, Exit screen, Endless, Level Transitions            | Random generation, Level design, Storyline, Companion character          |                                  |                                  |
 | Raghav   |                                      | Level design, endless mode, random generation| Level design                     |                                  |
 | George   |                                      |                            | Random generation + level design + Item collection |                                  |
