@@ -8,3 +8,4 @@ Present: Everyone
 * Fixed bugs
 * Polished up for final product
 * Ensured that all requirements were met
+* Testing among ourselves, testing with other teams
