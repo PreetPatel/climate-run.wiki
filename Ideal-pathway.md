@@ -1,4 +1,4 @@
-**CONTROLS**: The controls are very simple :
+**CONTROLS**: The controls are very intuitive :
 * Swipe left & right to move sideways
 * Swipe up to jump
 * Swipe down to slide
