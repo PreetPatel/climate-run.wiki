@@ -1,0 +1,8 @@
+## Shop to buy cosmetics for Flippy the penguin and his companions
+Our final prototype contains a means to add more functionality to the main menu. It allows us to save player progress and preferences through unity’s PlayerPrefs module. This allows us to add a special shop for players to use, where they can buy cosmetics for both the main character, Flippy, and the NPC characters that support Flippy in his adventures. Since player progress can be saved, it would be easy to implement a shop that keeps track of what the player has purchased. There can be two ways that cosmetics can be purchased by players; using in-game score and treating it as currency, which the player can accumulate to earn certain cosmetics and cosmetics that can only be bought through micro-transactions.
+
+## Advertisement played to obtain an extra life
+When the player loses the game, they can choose to play an ad to obtain an extra life. After retrieving an extra life, the level is recontinued but the user is in a location where they are unlikely to die as soon as they resume.  
+
+## Advertisement removal
+The player can choose to make a purchase to remove ads from the game. A fair purchase for this would be $2.99, which is a fair price. Once the player purchases the removal of ads, no ads will be played after the player loses the game. However, to make up for the aforementioned mechanic of gaining an extra life through watching an ad, the player will be given 4 lives permanently. This allows the buyer to not be disadvantaged by the lack of ads. Again, the player’s state and preferences can be saved, which means that the game will be able to track whether or not the player has paid for the ads to be removed.
