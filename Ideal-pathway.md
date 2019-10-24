@@ -6,7 +6,8 @@
 **CHEAT CODES**: Open pause menu and tap bottom right of it to skip to ending cutscene. This skip is invisible. The story mode is where this cheat code is significant, as it will trigger the cutscene. Nothing will happen in Endless mode.
 
 ![](https://i.imgur.com/kRKzFrx.png)
-Button is highlighted here by the red square (not present in the game)
+
+**The cheat button** is highlighted above by the red square (not visible in the game menu since its only for testing)
 
 **STORY**: Select story mode from the main menu. For testing purposes, a level selector was put there, so that the markers can choose which level to test.
  
