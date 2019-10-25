@@ -11,7 +11,7 @@
 * [[Monetisation Details|Monetisation]]   
 ### Game Details
 * [[Project Plan|Project-Plan]]  
-** [[Project Plan|Project-Plan]]  
+  * [[Project Plan|Project-Plan]]  
 * [[Project Plan|Project-Plan]]  
 ### Game Implementation
 
