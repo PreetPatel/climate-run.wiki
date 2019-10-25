@@ -8,8 +8,8 @@
 [[Ideal Pathway|Ideal-pathway]]  
 [[Final Features Checklist|Final-Features-Checklist]]  
 [[Serious Concept Mapping|Serious-Concept-Mapping]]  
-### Monetisation
-[[Monetisation Details|Monetisation]]  
+[[Monetisation Details|Monetisation]]   
+
 ### Meetings
 [[Meeting Minutes 2019 09 18|Meeting-Minutes-2019-09-18]]  
 [[Meeting Minutes 2019 09 23|Meeting-Minutes-2019-09-23]]  
