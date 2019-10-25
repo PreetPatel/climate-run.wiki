@@ -22,3 +22,8 @@ Strewn along the pathway through the forest are saplings that the player can col
 The fire trucks occur at regular intervals in the level. The player should try to jump on them. When they do, a slow-motion animation sequence is triggered. Splashes of water appear over the fires and they are put out. Then some bushes start to grow where the trees have died. This is a particularly important part of the forest level. Our intention is to promote firefighting and show what some of the solutions to the issue of forest fires can be.
 
 ![](https://i.imgur.com/qAfEsn6.png) ![](https://i.imgur.com/WiqLyfY.png) ![](https://i.imgur.com/JliLXmk.png)
+
+# Closing Cutscene
+The forest level ends on a positive note. The cutscene at the end is a green area free of fire. This was originally supposed to only occur if the player collected enough seeds and activated enough fire trucks, much in the same way the beach level is won if the player collects enough garbage. However, the forest level developer was unable to implement a losing scene before the deadline.
+
+![](https://i.imgur.com/SlFRF65.png)
