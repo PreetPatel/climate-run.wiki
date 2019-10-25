@@ -76,3 +76,6 @@ recording meeting minutes and documentation.
 The game will be developed with Unity, which will be used to handle objects around the levels
 and C#, which will be used for scripting to allow certain interactions between the objects
 created in Unity.
+## Work Breakdown Structure
+
+![](https://i.imgur.com/0JR9Ifr.png)
