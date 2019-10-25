@@ -1,11 +1,11 @@
 ###  Home
 * [[Home|Home]]
 * [[Team|Team]]
+* [[Individual Contributions|Individual-Contributions]]  
+* [[Reflections|Reflections]]  
 ### About
 * [[Project Plan|Project-Plan]]  
 * [[Design Documentation|Design-Documentation]]  
-* [[Individual Contributions|Individual-Contributions]]  
-* [[Reflections|Reflections]]  
 * [[Ideal Pathway|Ideal-pathway]]  
 * [[Final Features Checklist|Final-Features-Checklist]]  
 * [[Serious Concept Mapping|Serious-Concept-Mapping]]  
