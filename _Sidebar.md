@@ -3,7 +3,7 @@
 ### About
 [[Project Plan|Project-Plan]]  
 [[Design Documentation|Design-Documentation]]  
-[[Individual Contributions|Contributions]]  
+[[Individual Contributions|Individual-Contributions]]  
 [[Reflections|Reflections]]  
 [[Ideal Pathway|Ideal-pathway]]  
 [[Final Features Checklist|Final-Features-Checklist]]  
