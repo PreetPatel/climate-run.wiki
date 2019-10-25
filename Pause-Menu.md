@@ -1,1 +1,3 @@
-:)
+We had made a Pause Menu prefab, as we knew the menu would be used across all three levels in the game. This would also allow us to change the prefab, and have the changes propagate to all of the scenes without having to change them individually. The pause menu originally has one element that's visible, which is the pause button on the top right.
+
+Once this button is pressed, the menu would reveal itself on top of the rest of the UI and fade the background to a light grey. This would render all of the other UI (and game) unclickable. From there, the player can choose to resume their game, or go back to main menu.
