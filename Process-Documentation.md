@@ -20,7 +20,7 @@
 | Frank    | Player movement, Cutscenes, UI design and code, music, sound effects, Settings, Main Menu, Level Selector, Death menu, Pause menu, Highscore Screen, Leaderboards, saving settings and leaderboards|                            | Item collection, Garbage obstacle spawning, cutscene and code                   |                                  |
 | Samantha | Main menu, Level selector, Cutscenes, Exit screen, Endless, Level Transitions, Cheat code            | Random generation, Level design, Storyline, Companion character          |                                  |                                  |
 | Raghav   |                                      | Level design, endless mode, random generation| Level design                     |                                  |
-| George   |                                      |                            | Random generation + level design + Item collection |                                  |
+| George   |                  Beach Cutscenes                    |                            | Segment/Obstacle design and development, World design and development, Pollution level implementation, Trash obstacle spawning, Garbage collectable spawning, Garbage and Person animation |                                  |
 | Guangya  | DeathMenu                            |                            | Random generation + level design |                     |
 
 ## Reflections - After Prototype:
