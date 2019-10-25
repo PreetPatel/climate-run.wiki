@@ -1,7 +1,3 @@
-#
-
-#
-
 # SE:306 Project 2 Final Checklist
 
 ## By Team 4 - Negative Zero Studios
