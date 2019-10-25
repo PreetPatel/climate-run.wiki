@@ -18,7 +18,6 @@
   * [[Antarctica Level|Antarctica-Level]]
   * [[Beach Level|Beach-Level]]
   * [[Forest Level|Forest-Level]]
-  * [[Endless|Endless]]
 * [[NPCs|Non-Player-Characters]]
 * [[Menu Design|Menu-Design]]  
   * [[Home Menu|Home-Menu]]  
