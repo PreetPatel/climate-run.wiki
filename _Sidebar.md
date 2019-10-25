@@ -9,7 +9,8 @@
 * [[Ideal Pathway|Ideal-pathway]]  
 * [[Final Features Checklist|Final-Features-Checklist]]  
 * [[Serious Concept Mapping|Serious-Concept-Mapping]]  
-* [[Monetisation Details|Monetisation]]   
+* [[Monetisation|Monetisation]]   
+* [[Testing|Testing]]
 ### Game Details
 * [[Game Story|Game-Story]]  
 * [[Player Mechanics|Player-Mechanics]]  
