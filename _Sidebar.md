@@ -26,7 +26,7 @@
   * [[Settings|Settings]]  
   * [[Pause Menu|Pause-Menu]]  
   * [[Death Menu|Death-Menu]]  
-  * [[LeaderBoard|LeaderBoard]]  
+  * [[Leaderboard|LeaderBoard]]  
 * [[Sound and Audio|Sound-and-Audio]]
 
 ### Meetings
