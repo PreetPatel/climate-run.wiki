@@ -5,7 +5,7 @@ Climate Run contains three levels, the antarctica, beach and forest level. Each 
 The primary aim of all levels is for the player to survive. This means avoiding the obstacles to allow you to continue running. However, both the beach and forest levels have additional goals. This includes picking up rubbish to reduce pollution for the beach level and collecting seeds and putting out fires in the forest level.
 
 ## Obstacles
-At the centre of every level their are three lanes of obstacles. These obstacles can be divided into segments which can be divided into pieces. Pieces include things such as a slide, a jump, a ramp, etc, as the segment is spawned visually appealing assets are placed on these pieces and the piece is not shown. A segment is a combination of these pieces, which spans all three lanes and takes up a fixed length (Collectable items are placed on these segments). After this length another segment is spawned. 
+At the centre of every level their are three lanes of obstacles. These obstacles can be divided into segments which can be divided into pieces. Pieces include things such as a slide, a jump, a ramp, etc, as the segment is spawned visually appealing assets are placed on these pieces and the piece is not shown. A segment is a combination of these pieces, which spans all three lanes and takes up a fixed length (Collectable items are placed on these segments). After this length another segment is spawned.  
 ![](https://i.imgur.com/ewDisyt.png)  
 _Example of a Ramp Piece_  
 ![](https://i.imgur.com/XGcEwDf.png)  
