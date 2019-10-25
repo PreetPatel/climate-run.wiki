@@ -60,12 +60,12 @@ consequences (e.g makes the level harder)
 ## Features
 ### Design Features
 ● A player life/health system where lives/health can be lost/gained/maxed out (e.g.
-3 lives max)
-● Achievement system (e.g. rewards unlocked based on performance.)
+3 lives max)  
+● Achievement system (e.g. rewards unlocked based on performance.)  
 ● A high score screen (and a mechanism for storing those high scores) allowing users to
-enter their name for the high score function
-● Monetisation - pay to unlock new characters
-● Implement a 2.5D or 3D version of the game
+enter their name for the high score function  
+● Monetisation - pay to unlock new characters  
+● Implement a 2.5D or 3D version of the game  
 ### Advanced Feature
 The advanced feature we have chosen to implement is the Endless mode, where the player
 will infinitely run and the main objective is to reach as far as possible.
