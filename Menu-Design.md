@@ -1,4 +1,4 @@
-We have 6 different menus within the game:
+### We have 6 different menus within the game:
 
 [Home Menu](https://github.com/PreetPatel/SOFTENG306A2/wiki/Home-Menu)
 
