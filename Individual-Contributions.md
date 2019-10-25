@@ -1,5 +1,3 @@
-# Individual Contributions:
-
 | Name     | GameMechanics                        | Antarctica                 | Beach                            | Forest                           |
 |----------|--------------------------------------|----------------------------|----------------------------------|----------------------------------|
 | Preet    | Mobile Input, Player movement, Base functionality for menus                               |                            |Design                                  | Random generation + level design, endless mode|
