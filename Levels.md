@@ -9,6 +9,7 @@ At the centre of every level their are three lanes of obstacles. These obstacles
 
 ![](https://i.imgur.com/ewDisyt.png)  
 _Example of a Ramp Piece_  
+
 ![](https://i.imgur.com/XGcEwDf.png)  
 _Example of a visual of a Ramp Piece_  
 
