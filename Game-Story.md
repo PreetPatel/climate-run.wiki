@@ -1,5 +1,7 @@
-Flippy the penguin has just started migrating with his colony. However, whilst they slept, He
-drifted away on the ice they slept on, as it melted and broke off from the main piece of land.
+# Description
+The game starts when Flippy the penguin has just been woken up by a random penguin. Flippy is warned that, while he slept the ice he was sleeping on has begun melting. This means he has to begin running to avoid the ice melting underneath him. It also leads to other problems such as avalanches which get in his way as he runs. Eventually, Flippy reaches a plateau and realises he is now separated from the mainland. The random penguin introduces himself as Pingu and Tells Flippy about the damage global warming has caused and what can be done to fix it. At the end of his speech he implores Flippy to go help others by cleaning up the world to save his home.
+
+The next thing we see is Flippy washed up on a beach, here he is introduuced
 Flippy wakes up in an unknown land, with his parents and colony nowhere to be found. He
 must now find his way back to his colony, but he’s shocked by his surroundings. The amount
 of climate change effects and terrible human activities surrounding him was astonishing, which
