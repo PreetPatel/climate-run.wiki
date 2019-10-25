@@ -1,14 +1,13 @@
 # Home
 [[Home|Home]]
 # About
-[[Team Details|Team]]  
-[[Plan|Project-Plan]]  
+[[Project Plan|Project-Plan]]  
 [[Design Documentation|Design-Documentation]]  
 [[Individual Contributions|Contributions]]  
 [[Reflections|Reflections]]  
-[[Ideal Pathway|Ideal-pathway]] 
-[[Final Features Checklist|Final-Features-Checklist]]
-[[Serious Concept Mapping|Serious-Concept-Mapping]]
+[[Ideal Pathway|Ideal-pathway]]  
+[[Final Features Checklist|Final-Features-Checklist]]  
+[[Serious Concept Mapping|Serious-Concept-Mapping]]  
 # Monetisation
 [[Monetisation Details|Monetisation]]  
 # Meetings
