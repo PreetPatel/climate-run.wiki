@@ -1,5 +1,6 @@
 ###  Home
-[[Home|Home]]
+* [[Home|Home]]
+* [[Team|Team]]
 ### About
 * [[Project Plan|Project-Plan]]  
 * [[Design Documentation|Design-Documentation]]  
