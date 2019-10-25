@@ -12,5 +12,8 @@
 | Guangya Zhu | gzhu282 | [NoMacAlive](https://github.com/NoMacAlive) |
 | Raghav Garg | rgar969 | [Raghav Garg](https://github.com/raghavgarg32) |
 
-## Features Checklist
-[Features Checklist Documentation](https://docs.google.com/document/d/1_-4R5zHaGpMJkjcw0nqk1SaVNUX8SgWyTh3GA5qIA-8/edit?usp=sharing)
+## Meetings 
+Team times/places:
+* Meetings start time: 12pm
+* Meeting days: Any days most of our team members are available
+* Meeting places: UG4, HSB, Leech
