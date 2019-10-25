@@ -1,3 +1,6 @@
+### TESTING (IMPORTANT)
+**For testing individual scenes, the scenes need to be navigated to from the main menu. Otherwise, exceptions would occur, as music and sfx sources need to be loaded in the main menu scene. This is normally not a problem, as all players start from the main menu.**
+
 **CONTROLS**: The controls are very intuitive :
 * Swipe left & right to move sideways
 * Swipe up to jump
