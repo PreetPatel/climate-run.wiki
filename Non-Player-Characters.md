@@ -3,6 +3,9 @@ For each level, a companion was added to our main character. This companion foll
 ## Antarctica Level Companion
 The Antarctica level has Pingu the penguin talk to our protagonist about climate change effects on the melting glaciers of Antarctica
 
+![Pingu The Penguin](https://user-images.githubusercontent.com/38555691/67562863-0bf32400-f77c-11e9-8a65-974c56b484b8.png)
+
+
 ## Beach Level Companion
 The Beach level has Chippy the chicken, who talks to our protagonist about how the littering of beaches and oceans causes adverse consequences to the oceanic life. Chippy also talks about how the player can lessen the effects by picking up rubbish
 
