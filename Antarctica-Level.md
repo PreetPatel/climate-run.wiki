@@ -1,5 +1,5 @@
 ## Setting
-The Antarctica level shows Flippy's home being destroyed right before his eyes due to climate warming. As he runs through Antarctica the world around him collapses. Flippy has to try to avoid the destruction and escape his home. There are four different stages of destruction shown in this level, each has varying obstacles. Flippy's friend Pingu follows him as he runs and educates him on why this destruction is taking place and how he could stop it.
+The Antarctica level shows Flippy's home being destroyed right before his eyes due to climate warming. As he runs through Antarctica the world around him collapses. Flippy has to try to avoid the destruction and escape his home. There are four different stages of destruction shown in this level, each has varying obstacles. Flippy's friend Pingu follows him as he runs and educates him on why this destruction is taking place and how he could stop it. This level includes our tutorial.
 
 ## Stage 1
 At this stage, nothing really has happened. There are large snow mountains on the sides. This a tutorial stage. Here the user is taught how to play the game by taking them through some simple obstacles.
