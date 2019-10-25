@@ -11,12 +11,12 @@
 * [[Monetisation Details|Monetisation]]   
 ### Game Details
 * [[Menus|Menus]]  
-  * [[Home Menu|Home-Menu]] 
-  * [[Level Selection|Level-Selection]]
-  * [[Settings|Settings]]
-  * [[Pause Menu|Pause-Menu]]
-  * [[Death Menu|Death-Menu]]
-  * [[Leader Board|Leader-Board
+  * [[Home Menu|Home-Menu]]  
+  * [[Level Selection|Level-Selection]]  
+  * [[Settings|Settings]]  
+  * [[Pause Menu|Pause-Menu]]  
+  * [[Death Menu|Death-Menu]]  
+  * [[Leader Board|Leader-Board]]  
 * [[Project Plan|Project-Plan]]  
 
 ### Meetings
