@@ -5,9 +5,11 @@ The Antarctica level has Pingu the penguin talk to our protagonist about climate
 
 ## Beach Level Companion
 The Beach level has Chippy the chicken, who talks to our protagonist about how the littering of beaches and oceans causes adverse consequences to the oceanic life. Chippy also talks about how the player can lessen the effects by picking up rubbish
+
 ![Chippy the Chicken](https://user-images.githubusercontent.com/38555691/67561188-dac52480-f778-11e9-8bf9-f4ca0a1408a9.png)
 
 ## Forest Level Companion
 The Forest Level has Darwin the gorilla, who talks to our protagonist about forest fires and their effect on climate change. Darwin also talks bout how the player can plant more trees to help with the forest fires and deforestation.
+
 ![Darwin the gorilla](https://user-images.githubusercontent.com/38555691/67561484-6ccd2d00-f779-11e9-9cd8-7f4e12d353ce.png)
 
