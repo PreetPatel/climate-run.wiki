@@ -1,1 +1,1 @@
-:)
+Currently, the settings page only contains options to turn off in-game music and SFX. These settings are kept across different sessions of game-play, as long as the app stays intact and stays on the same device. This was achieved using Unity's PlayerPrefs module, which allowed for local storage of the player's preferences.
