@@ -1,1 +1,2 @@
-:)
+We used Unity's built in Video player to be able to make the background of our main menu a video. We felt that this would be a good addition to our main menu, as it would give new players a taste of what the game would look like. Also, we made a script to spawn in cloud sprites that go at random speeds and places near the top of the screen, right where the title screen is. We felt that adding a dynamic element to the main menu would make it enticing and would give our game a nice, polished view
+
