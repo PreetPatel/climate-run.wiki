@@ -21,7 +21,7 @@
 | Samantha | Main menu, Level selector, Cutscenes implementation, Exit screen, Endless implementation, Level Transitions, Cheat code            | Random generation, Level design, Storyline, Companion character          |                                  |                                  |
 | Raghav   |                                      | Level design, endless mode, random generation| Level design                     |                                  |
 | George   |                  Beach Cutscenes                    |                            | Segment/Obstacle design and development, World design and development, Pollution level implementation, Trash obstacle spawning, Garbage collectable spawning, Garbage and Person animation |                                  |
-| Guangya  | DeathMenu                            |                            | Random generation + level design |                     |
+| Guangya  | DeathMenu, ScoreUI                          |                            | Look for Asset, Segement/Obstacle, Tile Creation,  Random generation, level design, Companion |        Level design             |
 
 ## Reflections - After Prototype:
 Version control in Unity proved quite challenging at times because the editor software has proprietary data files which make it hard to resolve merge conflicts. In addition to working in separate branches, we found that communicating with each other about the changes we made to game scenes was important for avoiding conflicts. 
