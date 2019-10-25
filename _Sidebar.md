@@ -1,6 +1,6 @@
-# Home
+###  Home
 [[Home|Home]]
-# About
+### About
 [[Project Plan|Project-Plan]]  
 [[Design Documentation|Design-Documentation]]  
 [[Individual Contributions|Contributions]]  
@@ -8,9 +8,9 @@
 [[Ideal Pathway|Ideal-pathway]]  
 [[Final Features Checklist|Final-Features-Checklist]]  
 [[Serious Concept Mapping|Serious-Concept-Mapping]]  
-# Monetisation
+### Monetisation
 [[Monetisation Details|Monetisation]]  
-# Meetings
+### Meetings
 [[Meeting Minutes 2019 09 18|Meeting-Minutes-2019-09-18]]  
 [[Meeting Minutes 2019 09 23|Meeting-Minutes-2019-09-23]]  
 [[Meeting Minutes 2019 09 27|Meeting-Minutes-2019-09-27]]  
