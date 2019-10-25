@@ -1,0 +1,5 @@
+For the music and audio in the game, AudioSources and AudioClips were used to play the sounds. 2 Audiosources existed, one for music, and one for SFX, and a music controller was used to control both of them. These three objects stayed initiated across all scenes, which would prevent the need for those objects to be added to every single scene in the game. Since we have different soundtracks for each level, a changeMusic method is used, and a different AudioClip is loaded and played depending on the scene that the player is in. 
+
+Also, different sound effects are played throughout the game. Firstly, there's a button sound that is added to all buttons in the scene when it is loaded. When a scene is loaded, all buttons (active and inactive) get a listener, which calls the playSound method when the button is pressed.
+
+Furthermore, there are different sounds for when the player gets hurt, or dies. These are put within the PlayerMotor script, which keeps track of the player lives and crashes. Every time the player crashes into an object, a damage sound will play, and once the player dies, the death sound will play.
