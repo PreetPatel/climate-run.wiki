@@ -18,4 +18,4 @@ The next thing we see from Flippy is hes in the middle of a burning forest. Whil
 # Purpose
 This story is used to reinforce the deep mapping concepts. Every level provides its own scenario involving damage to the environment. In the antarctica level we see how global warming can melt the polar ice caps. In the beach level we see how pollution can negatively effect the environment. And in the forest level we see how deforestation and buring can damage the environment.
 
-Additionally, certain levels provide options for the player to combat climate change. This includes picking up garbage, collecting seed and putting out fires. These action affect the surrounding world providing the deep mapping and showing the user that there actions can help fight global warming.
+Additionally, certain levels provide options for the player to combat climate change. This includes picking up garbage, collecting seed and putting out fires. These action affect the surrounding world, providing a deep mapping and showing the user that their actions can help fight global warming.
