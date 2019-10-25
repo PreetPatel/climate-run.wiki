@@ -1,6 +1,7 @@
 The Forest level is the final level in Climate Run and is intended to be the hardest. Flippy encounters a gorilla named Darwin who warns him that they need to escape the forest as it is on fire.
 
-
+![](https://i.imgur.com/GyTpwz1.png)
+the opening cutscene for the forest level
 
 # Obstacles 
 The obstacles and terrain in the Forest level were designed to feel like a forest which is collapsing around the player.
