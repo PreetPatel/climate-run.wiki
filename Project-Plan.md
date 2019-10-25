@@ -1,4 +1,5 @@
 # Game Overview
+This page describes the initial plan for the project, details may have changed.
 ## Genre
 The team has chosen the game’s genre to be Platform game and a combination of Endless
 Running, and Auto Running. The game will have an endless running mode, where the goal is
