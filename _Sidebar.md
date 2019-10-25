@@ -9,6 +9,11 @@
 * [[Final Features Checklist|Final-Features-Checklist]]  
 * [[Serious Concept Mapping|Serious-Concept-Mapping]]  
 * [[Monetisation Details|Monetisation]]   
+### Game Details
+* [[Project Plan|Project-Plan]]  
+** [[Project Plan|Project-Plan]]  
+* [[Project Plan|Project-Plan]]  
+### Game Implementation
 
 ### Meetings
 * [[Meeting Minutes 2019 09 18|Meeting-Minutes-2019-09-18]]  
