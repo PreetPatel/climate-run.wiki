@@ -4,7 +4,7 @@
 
 | Name  | UPI | Username |
 | --- | --- | --- |
-| Preet Patel | ppat504 | [PreetPatel](https://github.com/PreetPatel) |
+| Preet Patel | preetpatel | [PreetPatel](https://github.com/PreetPatel) |
 | Marc Burgess| mbur556 | [margeobur](https://github.com/margeobur/) |
 | Samantha Woon | swoo490 | [wooneh](https://github.com/wooneh/) |
 | Frank Wang Ma | fwan175 | [FrankWangma](https://github.com/FrankWangma/) |
